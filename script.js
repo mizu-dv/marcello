@@ -32,7 +32,7 @@ document.addEventListener("DOMContentLoaded", function() {
     respostaCorreta: 48
     },
     {pergunta: " Como é conhecida essa versão do Agumon de Data squad? ",
-    opcoes:["Agumon Dats","Agumon S","GeoAgumon,Aguamon de 2006"],
+    opcoes:["Agumon Dats","Agumon S","GeoAgumon","Aguamon de 2006"],
     respostaCorreta: "Agumon de 2006"
     },
     {pergunta:"Qual é a idade do Masaru?",
